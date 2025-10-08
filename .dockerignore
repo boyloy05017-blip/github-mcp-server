@@ -8,4 +8,4 @@ third-party
 **/*.yaml
 **/*.md
 **/*_test.go
-LICENSE
+LICENSE,
